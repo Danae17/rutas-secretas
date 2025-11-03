@@ -1,0 +1,140 @@
+.custom-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; 
+    background-color: rgba(0,0,0,0.3);
+    backdrop-filter: blur(6px);
+    padding: 10px 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    z-index: 1000;
+}
+
+.navbar-brand .brand-text {
+  font-size: 1.5rem; 
+  font-weight: 600;
+}
+
+.navbar-brand {display: flex; align-items: center; gap: 0.5rem;         }
+.navbar-brand img {height: 50px; width: auto;}
+.brand-text {font-size: 1.2rem; font-weight: bold; line-height: 1;}
+
+.navbar-icon {
+  height: 30px;      
+  width: auto;       
+}
+
+.navbar-icon img {
+  height: 40px;      
+  width: auto;        
+}
+
+.navbar .d-flex a {
+    color: #ffffff;       
+    text-decoration: none; 
+    font-weight: 500;      
+}
+
+.navbar .d-flex a:hover {
+    color: #ffffff;      
+    text-decoration: none; 
+}
+
+.navbar .d-flex a:first-child::after {
+    content: "|";          
+    margin: 0 10px;        
+    color: #ccc;           
+}
+.navbar .dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 5px;
+    vertical-align: middle;
+    content: "▼"; 
+    font-size: 0.6rem;
+}
+
+@media (max-width: 576px) {
+  .navbar-icon img{
+    height: 30px;   
+  }
+}
+
+@media (max-width: 768px) {
+    .navbar-nav-wrapper {
+        width: 100%;
+    }
+    .navbar-nav {
+        flex-direction: column; 
+        align-items: flex-start;
+        margin-bottom: 15px;
+    }
+
+    .navbar-nav,
+    .navbar .d-flex {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.footer-simple{
+    background-color: #141a41;
+    color: #fff;
+    text-align: center;
+    padding: 0px 15px;
+}
+
+.footer-top{
+    margin-bottom: 6px;
+}
+
+.footer-logo{
+    width: 100px;
+    margin-bottom: 6px;
+    padding: 0;
+}
+
+.footer-slogan{
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.footer-bottom{
+    border-top: 1px solid #444;
+    padding-top: 8px;
+}
+
+.footer-nav a{
+    color: #ccc; 
+    margin: 0 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover{
+    color:#ffffff;
+    text-decoration: underline;
+}
+
+.footer-copy{
+    margin: 6px 0 0 0;
+    font-size: 0.85em;
+    color: #aaa;
+    padding: 0;
+} 
+
+.cart-count {
+  font-size: 0.75rem;          
+  font-weight: bold;
+  color: #fff;                 
+  background-color: #0d47a1;   
+  border-radius: 30%;           
+  padding: 0.2em 0.4em;
+  margin-left: 3px;             
+  vertical-align: top;          
+  display: inline-block;
+  min-width: 18px;
+  text-align: center;
+}
